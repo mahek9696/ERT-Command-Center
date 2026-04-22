@@ -1,0 +1,591 @@
+- generic:
+  - generic:
+    - list
+    - region "Notifications alt+T"
+    - generic:
+      - banner:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - img
+              - generic:
+                - heading [level=1]: ERT Command Center
+                - paragraph: Emergency Rescue Team Dashboard
+            - generic:
+              - button:
+                - img
+                - generic: Configuration
+              - generic:
+                - img
+                - generic: 00:16:41
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - generic: NORMAL
+      - generic:
+        - generic:
+          - generic:
+            - button:
+              - img
+              - text: 🚨 Notify All Employees
+      - main:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - img
+                      - text: Occupancy Overview
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - paragraph: Total Inside Building
+                          - paragraph: "9"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                        - generic: Employees Inside
+                      - generic:
+                        - generic: "6"
+                        - generic: / 8
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                        - generic: Employees Outside
+                      - generic:
+                        - generic: "2"
+                        - generic: / 8
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                        - generic: Visitors Inside
+                      - generic:
+                        - generic: "2"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                        - generic: Unknown Persons
+                      - generic:
+                        - generic: "1"
+              - generic:
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - img
+                      - text: Zone Occupancy
+                    - generic:
+                      - generic:
+                        - img
+                        - generic: "1"
+                      - generic:
+                        - img
+                        - generic: "0"
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Zone A - Main Office
+                      - generic:
+                        - generic:
+                          - img
+                          - generic: Occupancy
+                        - generic:
+                          - generic: "4"
+                          - generic: / 50
+                      - generic:
+                        - generic: Floor 1
+                        - generic:
+                          - generic:
+                            - img
+                            - generic: "1"
+                          - generic:
+                            - img
+                            - generic: "0"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Zone B - Conference Area
+                      - generic:
+                        - generic:
+                          - img
+                          - generic: Occupancy
+                        - generic:
+                          - generic: "2"
+                          - generic: / 30
+                      - generic:
+                        - generic: Floor 1
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Zone C - IT Department
+                      - generic:
+                        - generic:
+                          - img
+                          - generic: Occupancy
+                        - generic:
+                          - generic: "2"
+                          - generic: / 40
+                      - generic:
+                        - generic: Floor 2
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Zone D - Executive Floor
+                      - generic:
+                        - generic:
+                          - img
+                          - generic: Occupancy
+                        - generic:
+                          - generic: "1"
+                          - generic: / 20
+                      - generic:
+                        - generic: Floor 3
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img
+                    - generic:
+                      - heading [level=3]: LIVE CAMERA MONITORING
+                      - paragraph: AI-powered person detection • 6 cameras online
+                  - generic:
+                    - button:
+                      - img
+                      - text: Fullscreen
+                    - generic:
+                      - button:
+                        - img
+                      - button:
+                        - img
+                    - combobox:
+                      - generic:
+                        - generic: "CAM-01: Main Entrance"
+                      - img
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: "CAM-01: Main Entrance"
+                    - generic:
+                      - generic: Main Entrance
+                    - generic:
+                      - generic:
+                        - img
+                        - text: 0 faces
+                    - generic:
+                      - generic:
+                        - generic:
+                          - img
+                          - generic: "1"
+                        - generic:
+                          - img
+                          - generic:
+                            - generic: "IN:"
+                            - generic: "1"
+                          - generic:
+                            - generic: "OUT:"
+                            - generic: "0"
+                      - generic:
+                        - generic:
+                          - generic: 30 FPS
+                        - generic:
+                          - generic: LIVE
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: Double-click for fullscreen
+                - generic: ⓘ AI Detection Only • No Video Storage • Double-click camera for fullscreen
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - generic:
+                    - img
+                    - text: People Inside
+                  - generic: "9"
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: E
+                            - generic:
+                              - paragraph: Emily Davis
+                              - generic:
+                                - generic: employee
+                                - generic: Finance
+                          - generic:
+                            - generic:
+                              - img
+                              - text: A
+                        - generic:
+                          - generic:
+                            - generic: G
+                            - generic:
+                              - paragraph: "Guest: Alex Turner"
+                              - generic:
+                                - generic: visitor
+                          - generic:
+                            - generic:
+                              - img
+                              - text: B
+                        - generic:
+                          - generic:
+                            - generic: G
+                            - generic:
+                              - paragraph: "Guest: Maria Garcia"
+                              - generic:
+                                - generic: visitor
+                          - generic:
+                            - generic:
+                              - img
+                              - text: A
+                        - generic:
+                          - generic:
+                            - generic: J
+                            - generic:
+                              - paragraph: John Smith
+                              - generic:
+                                - generic: employee
+                                - generic: Engineering
+                          - generic:
+                            - generic:
+                              - img
+                              - text: A
+                        - generic:
+                          - generic:
+                            - generic: L
+                            - generic:
+                              - paragraph: Lisa Anderson
+                              - generic:
+                                - generic: employee
+                                - generic: Engineering
+                          - generic:
+                            - generic:
+                              - img
+                              - text: C
+                        - generic:
+                          - generic:
+                            - generic: M
+                            - generic:
+                              - paragraph: Michael Chen
+                              - generic:
+                                - generic: employee
+                                - generic: IT
+                          - generic:
+                            - generic:
+                              - img
+                              - text: C
+                        - generic:
+                          - generic:
+                            - generic: R
+                            - generic:
+                              - paragraph: Robert Wilson
+                              - generic:
+                                - generic: employee
+                                - generic: Executive
+                          - generic:
+                            - generic:
+                              - img
+                              - text: D
+                        - generic:
+                          - generic:
+                            - generic: S
+                            - generic:
+                              - paragraph: Sarah Johnson
+                              - generic:
+                                - generic: employee
+                                - generic: HR
+                          - generic:
+                            - generic:
+                              - img
+                              - text: B
+                        - generic:
+                          - generic:
+                            - generic: U
+                            - generic:
+                              - paragraph: Unknown Person
+                              - generic:
+                                - generic: unknown
+                          - generic:
+                            - generic:
+                              - img
+                              - text: A
+          - generic:
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - img
+                  - text: Simulation Controls
+              - generic:
+                - generic:
+                  - heading [level=4]:
+                    - img
+                    - text: Auto Simulation
+                  - combobox:
+                    - generic:
+                      - generic:
+                        - img
+                        - text: Full Emergency (Fire + Rescue)
+                    - img
+                  - generic:
+                    - img
+                    - generic: "Speed:"
+                    - generic:
+                      - button: 1x
+                      - button: 2x
+                      - button: 4x
+                  - button:
+                    - img
+                    - text: Run Simulation
+                - generic:
+                  - heading [level=4]: Manual Entry & Exit
+                  - generic:
+                    - combobox:
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Employee
+                      - img
+                    - combobox:
+                      - generic: Zone A - Main Office
+                      - img
+                  - generic:
+                    - button:
+                      - img
+                      - text: Entry
+                    - button:
+                      - img
+                      - text: Exit
+                - generic:
+                  - heading [level=4]:
+                    - img
+                    - text: Fire Simulation
+                  - generic:
+                    - button:
+                      - img
+                      - text: Zone A
+                    - button:
+                      - img
+                      - text: Zone B
+                    - button:
+                      - img
+                      - text: Zone C
+                    - button:
+                      - img
+                      - text: Zone D
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - generic:
+                    - img
+                    - text: Alerts
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                            - generic:
+                              - paragraph: Unknown Person entered ZONE-A
+                              - paragraph: 1 minute ago
+                            - generic:
+                              - button:
+                                - img
+            - generic:
+              - generic:
+                - generic:
+                  - heading [level=3]:
+                    - img
+                    - text: Face Detection Log
+                  - button:
+                    - img
+                - generic:
+                  - generic:
+                    - img
+                    - text: 0 Employees
+                  - generic:
+                    - img
+                    - text: 0 Visitors
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - img
+                        - paragraph: No face detections today
+            - generic:
+              - generic:
+                - heading [level=3]:
+                  - img
+                  - text: Activity Log
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: 00:15:24
+                          - generic:
+                            - img
+                          - generic:
+                            - generic:
+                              - generic: ENTRY
+                              - generic: Unknown Person
+                            - paragraph: Entered through main entrance to zone-a
+      - contentinfo:
+        - generic:
+          - generic:
+            - generic:
+              - generic: ERT Command Center v1.0
+              - generic: •
+              - generic: Emergency Rescue Team Dashboard
+            - generic:
+              - generic: System Online
+  - complementary:
+    - link:
+      - /url: https://lovable.dev/projects/cd252a7d-eb22-4877-a63d-70b4afbc0684?utm_source=lovable-badge
+      - generic: Edit with
+      - img
+    - button:
+      - img
+  - dialog "System Configuration" [ref=e560]:
+    - generic [ref=e563]:
+      - img [ref=e565]
+      - generic [ref=e568]:
+        - heading "System Configuration" [level=2] [ref=e569]
+        - paragraph [ref=e570]: Manage cameras, zones, team members, and alert settings
+    - generic [ref=e571]:
+      - tablist [ref=e573]:
+        - tab "Cameras" [selected] [ref=e574] [cursor=pointer]:
+          - img [ref=e575]
+          - generic [ref=e578]: Cameras
+        - tab "Floor Plan" [ref=e579] [cursor=pointer]:
+          - img [ref=e580]
+          - generic [ref=e583]: Floor Plan
+        - tab "Exits" [ref=e584] [cursor=pointer]:
+          - img [ref=e585]
+          - generic [ref=e588]: Exits
+        - tab "Blind Spots" [ref=e589] [cursor=pointer]:
+          - img [ref=e590]
+          - generic [ref=e595]: Blind Spots
+        - tab "Employees" [ref=e596] [cursor=pointer]:
+          - img [ref=e597]
+          - generic [ref=e602]: Employees
+        - tab "ERT Team" [ref=e603] [cursor=pointer]:
+          - img [ref=e604]
+          - generic [ref=e606]: ERT Team
+        - tab "Alerts" [ref=e607] [cursor=pointer]:
+          - img [ref=e608]
+          - generic [ref=e611]: Alerts
+      - tabpanel "Cameras" [active] [ref=e613]:
+        - generic [ref=e614]:
+          - generic [ref=e615]:
+            - generic [ref=e616]:
+              - heading "Camera Configuration" [level=3] [ref=e617]
+              - paragraph [ref=e618]: Add and manage surveillance cameras for each zone
+            - button "Add Camera" [ref=e620] [cursor=pointer]:
+              - img
+              - text: Add Camera
+          - button "How to connect network cameras" [ref=e622] [cursor=pointer]:
+            - img [ref=e623]
+            - generic [ref=e625]: How to connect network cameras
+          - generic [ref=e626]:
+            - generic [ref=e627]:
+              - generic [ref=e628]:
+                - img [ref=e630]
+                - generic [ref=e633]:
+                  - generic [ref=e634]:
+                    - generic [ref=e635]: "CAM-01: Main Entrance"
+                    - generic [ref=e636]: Active
+                  - paragraph [ref=e637]: Main Entrance
+              - generic [ref=e638]:
+                - button [ref=e639] [cursor=pointer]:
+                  - img
+                - button [ref=e640] [cursor=pointer]:
+                  - img
+            - generic [ref=e641]:
+              - generic [ref=e642]:
+                - img [ref=e644]
+                - generic [ref=e647]:
+                  - generic [ref=e648]:
+                    - generic [ref=e649]: "CAM-02: Exit Gate A"
+                    - generic [ref=e650]: Active
+                    - generic [ref=e651]: Exit Camera
+                  - paragraph [ref=e652]: Exit Gate A
+              - generic [ref=e653]:
+                - button [ref=e654] [cursor=pointer]:
+                  - img
+                - button [ref=e655] [cursor=pointer]:
+                  - img
+            - generic [ref=e656]:
+              - generic [ref=e657]:
+                - img [ref=e659]
+                - generic [ref=e662]:
+                  - generic [ref=e663]:
+                    - generic [ref=e664]: "CAM-03: Zone A"
+                    - generic [ref=e665]: Active
+                  - paragraph [ref=e666]: Zone A - Main Office
+              - generic [ref=e667]:
+                - button [ref=e668] [cursor=pointer]:
+                  - img
+                - button [ref=e669] [cursor=pointer]:
+                  - img
+            - generic [ref=e670]:
+              - generic [ref=e671]:
+                - img [ref=e673]
+                - generic [ref=e676]:
+                  - generic [ref=e677]:
+                    - generic [ref=e678]: "CAM-04: Zone B"
+                    - generic [ref=e679]: Active
+                  - paragraph [ref=e680]: Zone B - Conference
+              - generic [ref=e681]:
+                - button [ref=e682] [cursor=pointer]:
+                  - img
+                - button [ref=e683] [cursor=pointer]:
+                  - img
+            - generic [ref=e684]:
+              - generic [ref=e685]:
+                - img [ref=e687]
+                - generic [ref=e690]:
+                  - generic [ref=e691]:
+                    - generic [ref=e692]: "CAM-05: Zone C"
+                    - generic [ref=e693]: Active
+                  - paragraph [ref=e694]: Zone C - IT Dept
+              - generic [ref=e695]:
+                - button [ref=e696] [cursor=pointer]:
+                  - img
+                - button [ref=e697] [cursor=pointer]:
+                  - img
+            - generic [ref=e698]:
+              - generic [ref=e699]:
+                - img [ref=e701]
+                - generic [ref=e704]:
+                  - generic [ref=e705]:
+                    - generic [ref=e706]: "CAM-06: Zone D"
+                    - generic [ref=e707]: Active
+                  - paragraph [ref=e708]: Zone D - Executive
+              - generic [ref=e709]:
+                - button [ref=e710] [cursor=pointer]:
+                  - img
+                - button [ref=e711] [cursor=pointer]:
+                  - img
+    - button "Close" [ref=e712] [cursor=pointer]:
+      - img [ref=e713]
+      - generic [ref=e716]: Close

@@ -1,0 +1,14 @@
+[    6090ms] [LOG] [PersonDetection] Initializing TensorFlow.js... @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[    6365ms] [LOG] [CameraFeed] Starting webcam stream for CAM-01: Main Entrance @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[    6707ms] [LOG] [PersonDetection] TensorFlow backend: webgl @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[    6707ms] [LOG] [PersonDetection] Loading COCO-SSD model... @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   32497ms] [LOG] [PersonDetection] Model loaded successfully @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   57932ms] [LOG] [CameraFeed] Webcam stream started for CAM-01: Main Entrance @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   57933ms] [LOG] [CameraFeed] Starting detection for CAM-01: Main Entrance @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   68828ms] [LOG] [PersonDetection] Line crossing: entry by person #1 @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   68831ms] [LOG] [CameraFeed] Line crossing event: entry for person #1 @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[   70429ms] [LOG] [ERTContext] Realtime entry_exit_log: {schema: public, table: entry_exit_logs, commit_timestamp: 2026-04-21T18:45:25.154Z, eventType: INSERT, new: Object} @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:564
+[  144972ms] [WARNING] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}. @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:613
+[  179392ms] [LOG] [PersonDetection] Line crossing: entry by person #3 @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[  179392ms] [LOG] [CameraFeed] Line crossing event: entry for person #3 @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:22724
+[  180559ms] [LOG] [ERTContext] Realtime entry_exit_log: {schema: public, table: entry_exit_logs, commit_timestamp: 2026-04-21T18:47:15.392Z, eventType: INSERT, new: Object} @ https://ertcommandcenter.lovable.app/assets/index-BHD-FKnR.js:564

@@ -1,0 +1,365 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications (F8)":
+      - list
+    - region "Notifications alt+T"
+    - generic [ref=e3]:
+      - banner [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e7]:
+            - img [ref=e9]
+            - generic [ref=e11]:
+              - heading "ERT Command Center" [level=1] [ref=e12]
+              - paragraph [ref=e13]: Emergency Rescue Team Dashboard
+          - generic [ref=e14]:
+            - button "Configuration" [ref=e15] [cursor=pointer]:
+              - img
+              - generic [ref=e16]: Configuration
+            - generic [ref=e17]:
+              - img [ref=e18]
+              - generic [ref=e21]: 00:14:21
+            - generic [ref=e22]:
+              - img [ref=e24]
+              - generic [ref=e27]: NORMAL
+      - button "🚨 Notify All Employees" [ref=e31] [cursor=pointer]:
+        - img
+        - text: 🚨 Notify All Employees
+      - main [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - heading "Occupancy Overview" [level=3] [ref=e39]:
+                  - img [ref=e40]
+                  - text: Occupancy Overview
+                - generic [ref=e46]:
+                  - generic [ref=e49]:
+                    - paragraph [ref=e50]: Total Inside Building
+                    - paragraph [ref=e51]: "8"
+                  - generic [ref=e52]:
+                    - generic [ref=e53]:
+                      - img [ref=e55]
+                      - generic [ref=e59]: Employees Inside
+                    - generic [ref=e60]:
+                      - generic [ref=e61]: "6"
+                      - generic [ref=e62]: / 8
+                  - generic [ref=e63]:
+                    - generic [ref=e64]:
+                      - img [ref=e66]
+                      - generic [ref=e71]: Employees Outside
+                    - generic [ref=e72]:
+                      - generic [ref=e73]: "2"
+                      - generic [ref=e74]: / 8
+                  - generic [ref=e75]:
+                    - generic [ref=e76]:
+                      - img [ref=e78]
+                      - generic [ref=e81]: Visitors Inside
+                    - generic [ref=e83]: "2"
+                  - generic [ref=e84]:
+                    - generic [ref=e85]:
+                      - img [ref=e87]
+                      - generic [ref=e90]: Unknown Persons
+                    - generic [ref=e92]: "0"
+              - generic [ref=e93]:
+                - generic [ref=e95]:
+                  - heading "Zone Occupancy" [level=3] [ref=e96]:
+                    - img [ref=e97]
+                    - text: Zone Occupancy
+                  - generic [ref=e100]:
+                    - generic [ref=e101]:
+                      - img [ref=e102]
+                      - generic [ref=e105]: "0"
+                    - generic [ref=e106]:
+                      - img [ref=e107]
+                      - generic [ref=e110]: "0"
+                - generic [ref=e112]:
+                  - generic [ref=e113]:
+                    - generic [ref=e117]: Zone A - Main Office
+                    - generic [ref=e118]:
+                      - generic [ref=e119]:
+                        - img [ref=e120]
+                        - generic [ref=e125]: Occupancy
+                      - generic [ref=e126]:
+                        - generic [ref=e127]: "3"
+                        - generic [ref=e128]: / 50
+                    - generic [ref=e131]: Floor 1
+                  - generic [ref=e132]:
+                    - generic [ref=e136]: Zone B - Conference Area
+                    - generic [ref=e137]:
+                      - generic [ref=e138]:
+                        - img [ref=e139]
+                        - generic [ref=e144]: Occupancy
+                      - generic [ref=e145]:
+                        - generic [ref=e146]: "2"
+                        - generic [ref=e147]: / 30
+                    - generic [ref=e150]: Floor 1
+                  - generic [ref=e151]:
+                    - generic [ref=e155]: Zone C - IT Department
+                    - generic [ref=e156]:
+                      - generic [ref=e157]:
+                        - img [ref=e158]
+                        - generic [ref=e163]: Occupancy
+                      - generic [ref=e164]:
+                        - generic [ref=e165]: "2"
+                        - generic [ref=e166]: / 40
+                    - generic [ref=e169]: Floor 2
+                  - generic [ref=e170]:
+                    - generic [ref=e174]: Zone D - Executive Floor
+                    - generic [ref=e175]:
+                      - generic [ref=e176]:
+                        - img [ref=e177]
+                        - generic [ref=e182]: Occupancy
+                      - generic [ref=e183]:
+                        - generic [ref=e184]: "1"
+                        - generic [ref=e185]: / 20
+                    - generic [ref=e188]: Floor 3
+            - generic [ref=e189]:
+              - generic [ref=e191]:
+                - generic [ref=e192]:
+                  - img [ref=e194]
+                  - generic [ref=e197]:
+                    - heading "LIVE CAMERA MONITORING" [level=3] [ref=e198]
+                    - paragraph [ref=e199]: AI-powered person detection • 6 cameras online
+                - generic [ref=e200]:
+                  - button "Fullscreen" [ref=e201] [cursor=pointer]:
+                    - img
+                    - text: Fullscreen
+                  - generic [ref=e202]:
+                    - button [ref=e203] [cursor=pointer]:
+                      - img
+                    - button [ref=e204] [cursor=pointer]:
+                      - img
+                  - combobox [ref=e205] [cursor=pointer]:
+                    - generic:
+                      - generic: "CAM-01: Main Entrance"
+                    - img [ref=e206]
+              - generic [ref=e208]:
+                - generic [ref=e209] [cursor=pointer]:
+                  - generic [ref=e210]:
+                    - generic [ref=e214]: "CAM-01: Main Entrance"
+                    - generic [ref=e216]: Main Entrance
+                    - generic [ref=e218]:
+                      - img [ref=e219]
+                      - text: 0 faces
+                    - generic [ref=e227]:
+                      - img [ref=e228]
+                      - generic [ref=e230]: Loading AI Model...
+                    - generic [ref=e231]:
+                      - generic [ref=e232]:
+                        - generic [ref=e233]:
+                          - img [ref=e234]
+                          - generic [ref=e239]: "0"
+                        - generic [ref=e240]:
+                          - img [ref=e241]
+                          - generic [ref=e244]:
+                            - generic [ref=e245]: "IN:"
+                            - generic [ref=e246]: "0"
+                          - generic [ref=e248]:
+                            - generic [ref=e249]: "OUT:"
+                            - generic [ref=e250]: "0"
+                      - generic [ref=e251]:
+                        - generic [ref=e253]: 0 FPS
+                        - generic [ref=e256]: LIVE
+                  - generic:
+                    - generic:
+                      - img
+                      - generic: Double-click for fullscreen
+                - generic [ref=e257]: ⓘ AI Detection Only • No Video Storage • Double-click camera for fullscreen
+            - generic [ref=e258]:
+              - heading "People Inside 8" [level=3] [ref=e260]:
+                - generic [ref=e261]:
+                  - img [ref=e262]
+                  - text: People Inside
+                - generic [ref=e267]: "8"
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: E
+                    - generic [ref=e276]:
+                      - paragraph [ref=e277]: Emily Davis
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: employee
+                        - generic [ref=e280]: Finance
+                  - generic [ref=e282]:
+                    - img [ref=e283]
+                    - text: A
+                - generic [ref=e286]:
+                  - generic [ref=e287]:
+                    - generic [ref=e288]: G
+                    - generic [ref=e289]:
+                      - paragraph [ref=e290]: "Guest: Alex Turner"
+                      - generic [ref=e292]: visitor
+                  - generic [ref=e294]:
+                    - img [ref=e295]
+                    - text: B
+                - generic [ref=e298]:
+                  - generic [ref=e299]:
+                    - generic [ref=e300]: G
+                    - generic [ref=e301]:
+                      - paragraph [ref=e302]: "Guest: Maria Garcia"
+                      - generic [ref=e304]: visitor
+                  - generic [ref=e306]:
+                    - img [ref=e307]
+                    - text: A
+                - generic [ref=e310]:
+                  - generic [ref=e311]:
+                    - generic [ref=e312]: J
+                    - generic [ref=e313]:
+                      - paragraph [ref=e314]: John Smith
+                      - generic [ref=e315]:
+                        - generic [ref=e316]: employee
+                        - generic [ref=e317]: Engineering
+                  - generic [ref=e319]:
+                    - img [ref=e320]
+                    - text: A
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - generic [ref=e325]: L
+                    - generic [ref=e326]:
+                      - paragraph [ref=e327]: Lisa Anderson
+                      - generic [ref=e328]:
+                        - generic [ref=e329]: employee
+                        - generic [ref=e330]: Engineering
+                  - generic [ref=e332]:
+                    - img [ref=e333]
+                    - text: C
+                - generic [ref=e336]:
+                  - generic [ref=e337]:
+                    - generic [ref=e338]: M
+                    - generic [ref=e339]:
+                      - paragraph [ref=e340]: Michael Chen
+                      - generic [ref=e341]:
+                        - generic [ref=e342]: employee
+                        - generic [ref=e343]: IT
+                  - generic [ref=e345]:
+                    - img [ref=e346]
+                    - text: C
+                - generic [ref=e349]:
+                  - generic [ref=e350]:
+                    - generic [ref=e351]: R
+                    - generic [ref=e352]:
+                      - paragraph [ref=e353]: Robert Wilson
+                      - generic [ref=e354]:
+                        - generic [ref=e355]: employee
+                        - generic [ref=e356]: Executive
+                  - generic [ref=e358]:
+                    - img [ref=e359]
+                    - text: D
+                - generic [ref=e362]:
+                  - generic [ref=e363]:
+                    - generic [ref=e364]: S
+                    - generic [ref=e365]:
+                      - paragraph [ref=e366]: Sarah Johnson
+                      - generic [ref=e367]:
+                        - generic [ref=e368]: employee
+                        - generic [ref=e369]: HR
+                  - generic [ref=e371]:
+                    - img [ref=e372]
+                    - text: B
+          - generic [ref=e375]:
+            - generic [ref=e376]:
+              - heading "Simulation Controls" [level=3] [ref=e378]:
+                - img [ref=e379]
+                - text: Simulation Controls
+              - generic [ref=e381]:
+                - generic [ref=e382]:
+                  - heading "Auto Simulation" [level=4] [ref=e383]:
+                    - img [ref=e384]
+                    - text: Auto Simulation
+                  - combobox [ref=e386] [cursor=pointer]:
+                    - generic:
+                      - generic:
+                        - img
+                        - text: Full Emergency (Fire + Rescue)
+                    - img [ref=e387]
+                  - generic [ref=e389]:
+                    - img [ref=e390]
+                    - generic [ref=e393]: "Speed:"
+                    - generic [ref=e394]:
+                      - button "1x" [ref=e395] [cursor=pointer]
+                      - button "2x" [ref=e396] [cursor=pointer]
+                      - button "4x" [ref=e397] [cursor=pointer]
+                  - button "Run Simulation" [ref=e398] [cursor=pointer]:
+                    - img
+                    - text: Run Simulation
+                - generic [ref=e399]:
+                  - heading "Manual Entry & Exit" [level=4] [ref=e400]
+                  - generic [ref=e401]:
+                    - combobox [ref=e402] [cursor=pointer]:
+                      - generic:
+                        - generic:
+                          - img
+                          - text: Employee
+                      - img [ref=e403]
+                    - combobox [ref=e405] [cursor=pointer]:
+                      - generic: Zone A - Main Office
+                      - img [ref=e406]
+                  - generic [ref=e408]:
+                    - button "Entry" [ref=e409] [cursor=pointer]:
+                      - img
+                      - text: Entry
+                    - button "Exit" [ref=e410] [cursor=pointer]:
+                      - img
+                      - text: Exit
+                - generic [ref=e411]:
+                  - heading "Fire Simulation" [level=4] [ref=e412]:
+                    - img [ref=e413]
+                    - text: Fire Simulation
+                  - generic [ref=e415]:
+                    - button "Zone A" [ref=e416] [cursor=pointer]:
+                      - img
+                      - text: Zone A
+                    - button "Zone B" [ref=e417] [cursor=pointer]:
+                      - img
+                      - text: Zone B
+                    - button "Zone C" [ref=e418] [cursor=pointer]:
+                      - img
+                      - text: Zone C
+                    - button "Zone D" [ref=e419] [cursor=pointer]:
+                      - img
+                      - text: Zone D
+            - generic [ref=e420]:
+              - heading "Alerts" [level=3] [ref=e422]:
+                - generic [ref=e423]:
+                  - img [ref=e424]
+                  - text: Alerts
+              - generic [ref=e431]:
+                - img [ref=e432]
+                - paragraph [ref=e435]: No alerts
+            - generic [ref=e436]:
+              - generic [ref=e437]:
+                - generic [ref=e438]:
+                  - heading "Face Detection Log" [level=3] [ref=e439]:
+                    - img [ref=e440]
+                    - text: Face Detection Log
+                  - button [disabled]:
+                    - img
+                - generic [ref=e446]:
+                  - generic [ref=e447]:
+                    - img [ref=e448]
+                    - text: 0 Employees
+                  - generic [ref=e452]:
+                    - img [ref=e453]
+                    - text: 0 Visitors
+              - img [ref=e463]
+            - generic [ref=e468]:
+              - heading "Activity Log" [level=3] [ref=e470]:
+                - img [ref=e471]
+                - text: Activity Log
+              - generic [ref=e477]:
+                - img [ref=e478]
+                - paragraph [ref=e480]: No activity recorded
+      - contentinfo [ref=e481]:
+        - generic [ref=e483]:
+          - generic [ref=e484]:
+            - generic [ref=e485]: ERT Command Center v1.0
+            - generic [ref=e486]: •
+            - generic [ref=e487]: Emergency Rescue Team Dashboard
+          - generic [ref=e490]: System Online
+  - complementary "Edit with Lovable" [ref=e491]:
+    - link "Edit with Lovable" [ref=e492] [cursor=pointer]:
+      - /url: https://lovable.dev/projects/cd252a7d-eb22-4877-a63d-70b4afbc0684?utm_source=lovable-badge
+      - generic [ref=e493]: Edit with
+      - img [ref=e494]
+    - button "Dismiss" [ref=e499] [cursor=pointer]:
+      - img [ref=e500]
