@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig, devices } from "@playwright/test";
 
+const fakeVideoFile = process.env.PLAYWRIGHT_FAKE_VIDEO_FILE;
+
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -29,6 +31,9 @@ export default defineConfig({
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 
+    // Prevent browser permission popups from blocking headed test runs.
+    permissions: ["camera", "microphone"],
+
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: "on-first-retry",
   },
@@ -37,7 +42,18 @@ export default defineConfig({
   projects: [
     {
       name: "chromium",
-      use: { ...devices["Desktop Chrome"] },
+      use: {
+        ...devices["Desktop Chrome"],
+        launchOptions: {
+          args: [
+            "--use-fake-ui-for-media-stream",
+            "--use-fake-device-for-media-stream",
+            ...(fakeVideoFile
+              ? [`--use-file-for-fake-video-capture=${fakeVideoFile}`]
+              : []),
+          ],
+        },
+      },
     },
 
     // {
